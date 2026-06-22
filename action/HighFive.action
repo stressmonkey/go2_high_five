@@ -1,0 +1,11 @@
+# Goal: how to perform the high five
+float32 target_height   # How high to raise the front leg (meters)
+int32 hold_seconds      # How long to hold the raised position
+---
+# Result: outcome when complete
+bool success
+string message
+---
+# Feedback: reported during execution
+string phase        # "raising", "extending", "ready", "retracting", "lowering", "complete"
+float32 progress    # 0.0 -> 1.0

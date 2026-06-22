@@ -1,0 +1,12 @@
+high_five_server:
+  ros__parameters:
+    namespace: "robot1"
+    joint_states_topic: "/robot1/joint_states"
+    joint_command_topic: "/robot1/joint_group_controller/commands"
+
+    high_five.default_target_height: 2.5
+    high_five.default_hold_seconds: 2
+    high_five.raise_duration: 0.6
+    high_five.extend_duration: 0.6
+    high_five.lower_duration: 0.6
+    high_five.retract_duration: 0.6
