@@ -26,7 +26,7 @@ This package demonstrates:
 
 ```bash
 cd ~/go_sim/src
-git clone <your-repo-url> go2_high_five
+git clone https://github.com/stressmonkey/go2_high_five/ go2_high_five
 cd ~/go_sim
 colcon build --packages-select go2_high_five
 source install/setup.bash
